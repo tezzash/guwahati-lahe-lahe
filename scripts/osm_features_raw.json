@@ -1,0 +1,910 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-28T11:35:02Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1577816075,
+  "lat": 26.1914795,
+  "lon": 91.7519783,
+  "tags": {
+    "amenity": "planetarium",
+    "name": "Guwahati Planetarium",
+    "tourism": "museum",
+    "wikidata": "Q5622000",
+    "wikipedia": "en:Guwahati Planetarium"
+  }
+},
+{
+  "type": "node",
+  "id": 1579094747,
+  "lat": 26.1965820,
+  "lon": 91.7451415,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Umananda Mandir",
+    "religion": "hindu",
+    "wikidata": "Q7881086"
+  }
+},
+{
+  "type": "node",
+  "id": 4689353607,
+  "lat": 26.1553915,
+  "lon": 91.6614643,
+  "tags": {
+    "addr:city": "Guwahati",
+    "addr:postcode": "781014",
+    "name": "Administrative Building, Gauhati University",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 5964210725,
+  "lat": 26.1527703,
+  "lon": 91.6598087,
+  "tags": {
+    "addr:city": "Guwahati",
+    "addr:postcode": "781014",
+    "name": "Department of Chemistry, Gauhati University",
+    "office": "educational_institution"
+  }
+},
+{
+  "type": "node",
+  "id": 5964212068,
+  "lat": 26.1522310,
+  "lon": 91.6588914,
+  "tags": {
+    "addr:city": "Guwahati",
+    "addr:postcode": "781014",
+    "name": "Department of Instrumentation & USIC, Gauhati University",
+    "office": "educational_institution",
+    "opening_hours": "Mo-Fr 10:00-16:00"
+  }
+},
+{
+  "type": "node",
+  "id": 6160810292,
+  "lat": 26.1121506,
+  "lon": 91.7977943,
+  "tags": {
+    "addr:postcode": "781029",
+    "name": "Basistha Chariali",
+    "place": "suburb",
+    "postal_code": "781029"
+  }
+},
+{
+  "type": "node",
+  "id": 6160818822,
+  "lat": 26.1836349,
+  "lon": 91.8130252,
+  "tags": {
+    "name": "Noonmati Refinery",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 6161176228,
+  "lat": 26.1651070,
+  "lon": 91.7059298,
+  "tags": {
+    "name": "Kamakhya Temple",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 6944734361,
+  "lat": 26.1160969,
+  "lon": 91.7217693,
+  "tags": {
+    "addr:housenumber": "ISBT office building",
+    "addr:street": "1st floor",
+    "description": "Chair - Rs50 first hour then Rs20 each for extra hours\nBed (AC) - Rs 400 day/Rs 500 night\nBed (Non AC) - Rs 200 day/Rs 300 night",
+    "highway": "rest_area",
+    "name": "ISBT Waiting Room",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 7537681015,
+  "lat": 26.1849575,
+  "lon": 91.7589030,
+  "tags": {
+    "addr:district": "Kamrup Metropolitan",
+    "addr:full": "Gnb Road, Silphukuri, Guwahati",
+    "addr:postcode": "781003",
+    "addr:state": "Assam",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Umananda Clinic",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 11350676816,
+  "lat": 26.1525065,
+  "lon": 91.6577309,
+  "tags": {
+    "addr:city": "Jalukbari",
+    "addr:district": "Kamrup,metropolitan",
+    "addr:housenumber": "Gopinath Bordoloi Nagar",
+    "addr:postcode": "781014",
+    "addr:street": "Gauhati University Road",
+    "name": "Department of Geography,Gauhati University,Guwahati",
+    "office": "educational_institution",
+    "opening_hours": "Mo-Fr 09:00-17:00",
+    "phone": "0361 257 0372",
+    "website": "https://gauhati.ac.in/science/geography"
+  }
+},
+{
+  "type": "node",
+  "id": 12028595478,
+  "lat": 26.1126463,
+  "lon": 91.7977608,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Basistha Chariali",
+    "operator": "Assam State Transport Corporation",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12028595479,
+  "lat": 26.1126389,
+  "lon": 91.7979332,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Basistha Chariali",
+    "operator": "Assam State Transport Corporation",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12350937055,
+  "lat": 26.1126206,
+  "lon": 91.7987542,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "basistha bus stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 12506621901,
+  "lat": 26.1912512,
+  "lon": 91.7513535,
+  "tags": {
+    "amenity": "courthouse",
+    "name": "Gauhati High court New building"
+  }
+},
+{
+  "type": "node",
+  "id": 12651112924,
+  "lat": 26.1189284,
+  "lon": 91.8225255,
+  "tags": {
+    "amenity": "bus_station",
+    "bus": "yes",
+    "name": "Inter State Bus Terminal - ISBT Khanapara",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 12978095767,
+  "lat": 26.1132115,
+  "lon": 91.7981932,
+  "tags": {
+    "name": "basistha medico's",
+    "shop": "medical_supply"
+  }
+},
+{
+  "type": "node",
+  "id": 13016771459,
+  "lat": 26.1790751,
+  "lon": 91.8119398,
+  "tags": {
+    "name": "Umananda Pharmacy",
+    "shop": "chemist"
+  }
+},
+{
+  "type": "way",
+  "id": 44640855,
+  "center": {
+    "lat": 26.1965301,
+    "lon": 91.7449821
+  },
+  "tags": {
+    "name": "Umananda Island",
+    "name:as": "উমানন্দ",
+    "name:en": "Peacock Island",
+    "name:ml": "ഉമാനന്ദ ദ്വീപ്",
+    "place": "islet",
+    "wikidata": "Q7881087"
+  }
+},
+{
+  "type": "way",
+  "id": 44643152,
+  "center": {
+    "lat": 26.1589215,
+    "lon": 91.6913546
+  },
+  "tags": {
+    "alt_name": "Assam Trunk Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "30",
+    "name": "Assam Trunk Road Flyover",
+    "oneway": "yes",
+    "source": "Yahoo hires"
+  }
+},
+{
+  "type": "way",
+  "id": 44898808,
+  "center": {
+    "lat": 26.1672347,
+    "lon": 91.6971449
+  },
+  "tags": {
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Pandu Kamakhya Road",
+    "oneway": "no",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 122008074,
+  "center": {
+    "lat": 26.1783086,
+    "lon": 91.7835049
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Bhaskar Nagar Road (Bye Lane 2)",
+    "source": "Bing Highres",
+    "surface": "dirt"
+  }
+},
+{
+  "type": "way",
+  "id": 144357673,
+  "center": {
+    "lat": 26.1901112,
+    "lon": 91.7506485
+  },
+  "tags": {
+    "building": "yes",
+    "name": "High Court"
+  }
+},
+{
+  "type": "way",
+  "id": 144357676,
+  "center": {
+    "lat": 26.1915368,
+    "lon": 91.7520375
+  },
+  "tags": {
+    "addr:city": "Guwahati",
+    "addr:postcode": "781001",
+    "addr:street": "Bhuban Road",
+    "building": "commercial",
+    "name": "Guwahati planetarium",
+    "smoking": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 156050263,
+  "center": {
+    "lat": 26.1424473,
+    "lon": 91.7900677
+  },
+  "tags": {
+    "government": "legislative",
+    "landuse": "commercial",
+    "name": "Assam Secretariat Complex",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 261074454,
+  "center": {
+    "lat": 26.1786275,
+    "lon": 91.7433912
+  },
+  "tags": {
+    "addr:city": "Guwahati",
+    "highway": "tertiary",
+    "lanes": "2",
+    "name": "Assam Trunk Road",
+    "name:as": "অসম সুমহামাৰ্গ",
+    "name:en": "Assam Trunk Road",
+    "name:hi": "असम सुमहामार्ग",
+    "name:sa": "असम-सुमहामार्ग",
+    "oneway": "no",
+    "ref": "4",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 393657586,
+  "center": {
+    "lat": 26.1675546,
+    "lon": 91.7200858
+  },
+  "tags": {
+    "highway": "primary",
+    "maxspeed": "30",
+    "name": "Assam Trunk Rd",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 497748249,
+  "center": {
+    "lat": 26.1404037,
+    "lon": 91.8028093
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Bhaskar Jyoti Path"
+  }
+},
+{
+  "type": "way",
+  "id": 508686106,
+  "center": {
+    "lat": 26.1590092,
+    "lon": 91.6913592
+  },
+  "tags": {
+    "alt_name": "Assam Trunk Road",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "30",
+    "name": "Assam Trunk Road Flyover",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 631588867,
+  "center": {
+    "lat": 26.1522233,
+    "lon": 91.6588952
+  },
+  "tags": {
+    "addr:city": "Guwahati",
+    "addr:postcode": "781014",
+    "building": "university",
+    "building:levels": "3",
+    "name": "Department of Instrumentation & USIC, Gauhati University"
+  }
+},
+{
+  "type": "way",
+  "id": 631589369,
+  "center": {
+    "lat": 26.1524366,
+    "lon": 91.6587557
+  },
+  "tags": {
+    "addr:city": "Guwahati",
+    "addr:postcode": "781014",
+    "building": "university",
+    "building:levels": "3",
+    "name": "Workshop, Department of Instrumentation & USIC, Gauhati University"
+  }
+},
+{
+  "type": "way",
+  "id": 631591511,
+  "center": {
+    "lat": 26.1527590,
+    "lon": 91.6598033
+  },
+  "tags": {
+    "addr:city": "Guwahati",
+    "addr:postcode": "781014",
+    "building": "university",
+    "building:levels": "2",
+    "name": "Department of Chemistry, Gauhati University"
+  }
+},
+{
+  "type": "way",
+  "id": 750885463,
+  "center": {
+    "lat": 26.1311163,
+    "lon": 91.8232762
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Kalakshetra",
+    "opening_hours": "Mo-Su 10:00-19:00",
+    "operator": "Govt. of Assam"
+  }
+},
+{
+  "type": "way",
+  "id": 760147134,
+  "center": {
+    "lat": 26.1535112,
+    "lon": 91.6646853
+  },
+  "tags": {
+    "addr:city": "Guwahati",
+    "addr:housenumber": "Gopinath Bardoloi Nagar",
+    "addr:postcode": "781014",
+    "addr:street": "Jalukbari",
+    "amenity": "university",
+    "internet_access": "yes",
+    "name": "Gauhati University",
+    "website": "https://www.gauhati.ac.in/",
+    "wikidata": "Q4475791"
+  }
+},
+{
+  "type": "way",
+  "id": 911898458,
+  "center": {
+    "lat": 26.1480371,
+    "lon": 91.7374191
+  },
+  "tags": {
+    "name": "Line-4: ISBT to Paltan Bazar (9.4 km)",
+    "proposed": "subway",
+    "railway": "proposed"
+  }
+},
+{
+  "type": "way",
+  "id": 1000095933,
+  "center": {
+    "lat": 26.1422163,
+    "lon": 91.7945385
+  },
+  "tags": {
+    "alt_name": "Mahapurush Srimanta Sankardeva Path",
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "2",
+    "name": "Dispur Flyover",
+    "name:as": "দিছপুৰ ফ্লাই অভাৰ",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1000095935,
+  "center": {
+    "lat": 26.1403248,
+    "lon": 91.7969133
+  },
+  "tags": {
+    "alt_name": "Mahapurush Srimanta Sankardeva Path",
+    "bicycle": "no",
+    "bridge": "yes",
+    "foot": "no",
+    "highway": "primary",
+    "horse": "no",
+    "lanes": "2",
+    "layer": "2",
+    "name": "Dispur Flyover",
+    "name:as": "দিছপুৰ ফ্লাই অভাৰ",
+    "oneway": "yes",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1041912057,
+  "center": {
+    "lat": 26.1766150,
+    "lon": 91.7794646
+  },
+  "tags": {
+    "highway": "residential",
+    "name": "Bhaskar Nagar Road",
+    "source": "maxar;Bing Highres",
+    "surface": "dirt"
+  }
+},
+{
+  "type": "way",
+  "id": 1054721874,
+  "center": {
+    "lat": 26.1871333,
+    "lon": 91.7503739
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Dighalipukhuri Road",
+    "name:etymology:wikidata": "Q5275683",
+    "oneway": "yes",
+    "source": "bing hires"
+  }
+},
+{
+  "type": "way",
+  "id": 1054721899,
+  "center": {
+    "lat": 26.1893759,
+    "lon": 91.7509763
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Dighalipukhuri War Memorial"
+  }
+},
+{
+  "type": "way",
+  "id": 1135608706,
+  "center": {
+    "lat": 26.1762007,
+    "lon": 91.7313417
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "30",
+    "name": "Assam Trunk Rd",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1210473143,
+  "center": {
+    "lat": 26.1858533,
+    "lon": 91.7505149
+  },
+  "tags": {
+    "highway": "primary",
+    "name": "Dighalipukhuri Road",
+    "name:etymology:wikidata": "Q5275683",
+    "oneway": "yes",
+    "source": "bing hires"
+  }
+},
+{
+  "type": "way",
+  "id": 1268305488,
+  "center": {
+    "lat": 26.1432857,
+    "lon": 91.7931943
+  },
+  "tags": {
+    "alt_name": "Mahapurush Srimanta Sankardeva Path",
+    "bridge": "yes",
+    "highway": "primary",
+    "lanes": "2",
+    "layer": "1",
+    "name": "Dispur Flyover",
+    "name:as": "দিছপুৰ ফ্লাই অভাৰ",
+    "name:etymology:wikidata": "Q3116915",
+    "oneway": "yes",
+    "source": "Yahoo hires"
+  }
+},
+{
+  "type": "way",
+  "id": 1303639550,
+  "center": {
+    "lat": 26.1971891,
+    "lon": 91.7139516
+  },
+  "tags": {
+    "bridge": "yes",
+    "bridge:structure": "cable-stayed",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Kumar Bhaskar Varma Setu",
+    "name:etymology:wikidata": "Q1144153",
+    "oneway": "yes",
+    "start_date": "2026-02-14",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1303639554,
+  "center": {
+    "lat": 26.1723348,
+    "lon": 91.7264561
+  },
+  "tags": {
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "30",
+    "name": "Assam Trunk Rd",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1303639555,
+  "center": {
+    "lat": 26.1787452,
+    "lon": 91.7343227
+  },
+  "tags": {
+    "highway": "primary",
+    "maxspeed": "30",
+    "name": "Assam Trunk Rd",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1303639558,
+  "center": {
+    "lat": 26.1706990,
+    "lon": 91.7241766
+  },
+  "tags": {
+    "highway": "primary",
+    "maxspeed": "30",
+    "name": "Assam Trunk Rd",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1303639559,
+  "center": {
+    "lat": 26.1756590,
+    "lon": 91.7322910
+  },
+  "tags": {
+    "access": "no",
+    "highway": "primary",
+    "maxspeed": "30",
+    "name": "Assam Trunk Rd",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1303639560,
+  "center": {
+    "lat": 26.1718174,
+    "lon": 91.7272304
+  },
+  "tags": {
+    "access": "no",
+    "highway": "primary",
+    "maxspeed": "30",
+    "name": "Assam Trunk Rd",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1303639561,
+  "center": {
+    "lat": 26.1731046,
+    "lon": 91.7304461
+  },
+  "tags": {
+    "access": "no",
+    "bridge": "yes",
+    "highway": "primary",
+    "layer": "1",
+    "maxspeed": "30",
+    "name": "Assam Trunk Rd",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1316340877,
+  "center": {
+    "lat": 26.1387895,
+    "lon": 91.7988376
+  },
+  "tags": {
+    "alt_name": "Mahapurush Srimanta Sankardeva Path",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Dispur Flyover",
+    "name:as": "দিছপুৰ ফ্লাই অভাৰ",
+    "name:etymology:wikidata": "Q3116915",
+    "oneway": "yes",
+    "source": "Yahoo hires"
+  }
+},
+{
+  "type": "way",
+  "id": 1316340878,
+  "center": {
+    "lat": 26.1441741,
+    "lon": 91.7920960
+  },
+  "tags": {
+    "alt_name": "Mahapurush Srimanta Sankardeva Path",
+    "highway": "primary",
+    "lanes": "2",
+    "name": "Dispur Flyover",
+    "name:as": "দিছপুৰ ফ্লাই অভাৰ",
+    "name:etymology:wikidata": "Q3116915",
+    "oneway": "yes",
+    "source": "Yahoo hires"
+  }
+},
+{
+  "type": "way",
+  "id": 1316346959,
+  "center": {
+    "lat": 26.1591435,
+    "lon": 91.6938124
+  },
+  "tags": {
+    "alt_name": "Assam Trunk Road",
+    "highway": "primary",
+    "maxspeed": "30",
+    "name": "Assam Trunk Road Flyover",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1316346960,
+  "center": {
+    "lat": 26.1590713,
+    "lon": 91.6938063
+  },
+  "tags": {
+    "alt_name": "Assam Trunk Road",
+    "highway": "primary",
+    "maxspeed": "30",
+    "name": "Assam Trunk Road Flyover",
+    "oneway": "yes",
+    "source": "Yahoo hires"
+  }
+},
+{
+  "type": "way",
+  "id": 1316346961,
+  "center": {
+    "lat": 26.1588559,
+    "lon": 91.6889006
+  },
+  "tags": {
+    "alt_name": "Assam Trunk Road",
+    "highway": "primary",
+    "name": "Assam Trunk Road Flyover",
+    "oneway": "yes",
+    "source": "Yahoo hires"
+  }
+},
+{
+  "type": "way",
+  "id": 1316346962,
+  "center": {
+    "lat": 26.1587595,
+    "lon": 91.6888935
+  },
+  "tags": {
+    "alt_name": "Assam Trunk Road",
+    "highway": "primary",
+    "name": "Assam Trunk Road Flyover",
+    "oneway": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1478892440,
+  "center": {
+    "lat": 26.1982241,
+    "lon": 91.7150846
+  },
+  "tags": {
+    "bridge": "yes",
+    "bridge:structure": "cable-stayed",
+    "highway": "primary",
+    "lanes": "3",
+    "layer": "1",
+    "lit": "yes",
+    "name": "Kumar Bhaskar Varma Setu",
+    "name:etymology:wikidata": "Q1144153",
+    "oneway": "yes",
+    "start_date": "2026-02-14",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1559095590,
+  "center": {
+    "lat": 26.1869873,
+    "lon": 91.7483695
+  },
+  "tags": {
+    "amenity": "university",
+    "education": "university",
+    "name": "Cotton University",
+    "operator": "Cotton University",
+    "operator:type": "university",
+    "start_date": "1901",
+    "website": "https://cottonuniversity.ac.in/"
+  }
+},
+{
+  "type": "way",
+  "id": 1574360029,
+  "center": {
+    "lat": 26.2205801,
+    "lon": 91.6988576
+  },
+  "tags": {
+    "bridge:structure": "cable-stayed",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Kumar Bhaskar Varma Setu",
+    "oneway": "yes",
+    "start_date": "2026-02-14",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 1574360030,
+  "center": {
+    "lat": 26.2207232,
+    "lon": 91.6988665
+  },
+  "tags": {
+    "bridge:structure": "cable-stayed",
+    "highway": "primary",
+    "lanes": "3",
+    "lit": "yes",
+    "name": "Kumar Bhaskar Varma Setu",
+    "oneway": "yes",
+    "start_date": "2026-02-14",
+    "surface": "asphalt"
+  }
+}
+
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "summary":  "Revised full code, visual, lighting, performance, boundary-pole collision, and road-physics audit & repair plan for Guwahati: Lahe Lahe incorporating user feedback to move all streetlamps/poles off mid-road onto outer road boundaries with active solid collision.",
+  "updatedAt":  "2026-12-29T10:44:52.998629098Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}

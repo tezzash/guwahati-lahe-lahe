@@ -1,0 +1,6 @@
+{
+  "name": "Guwahati: Lahe Lahe",
+  "description": "A 3D open-world driving simulator set in real-world Guwahati featuring the Brahmaputra River, Old and New Saraighat Bridges, Kumar Bhaskar Varma Setu, OSM roads and flyovers, vehicle physics, dynamic monsoon weather, GPS navigation, and Photo Mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
