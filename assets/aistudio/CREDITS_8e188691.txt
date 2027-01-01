@@ -1,0 +1,3 @@
+Map and roads: (c) OpenStreetMap contributors (ODbL)
+Buildings: Overture Maps, including OpenStreetMap, Google Open Buildings and Microsoft
+sky-sunset.hdr: "Venice Sunset" from Poly Haven (CC0), copy taken from the three.js examples
